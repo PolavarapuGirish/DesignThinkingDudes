@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mentoring Team — Dudes</title>
+<meta name="description" content="The mentors guiding the Dudes project group through their design thinking journey." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span class="brand-mark">◇</span> Dudes</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="mentors.html" class="active">Mentors</a>
+  </nav>
+</header>
+
+<main class="prose-page">
+  <p class="eyebrow">Mentoring team</p>
+  <h1>The people behind the guidance</h1>
+  <p class="lead">Our mentors bring a mix of industry, research, and studio practice. They challenge our assumptions, sharpen our thinking, and keep our work honest.</p>
+
+  <section class="mentor-grid">
+    <article class="mentor-card">
+      <div class="mentor-avatar" data-letter="R">R</div>
+      <h3>Raj Narayanan</h3>
+      <p class="mentor-role">Mentor · Strategy & Systems</p>
+      <p>Raj guides teams through framing complex problems and turning ambiguous research into focused product directions. His feedback is famously direct and famously useful.</p>
+    </article>
+    <article class="mentor-card">
+      <div class="mentor-avatar" data-letter="S">S</div>
+      <h3>Sayoni Laha</h3>
+      <p class="mentor-role">Mentor · Research & Empathy</p>
+      <p>Sayoni anchors teams in user research, helping them slow down, listen carefully, and let the field shape the brief. She brings a sharp eye for cultural nuance.</p>
+    </article>
+    <article class="mentor-card">
+      <div class="mentor-avatar" data-letter="A">A</div>
+      <h3>Abhishek</h3>
+      <p class="mentor-role">Mentor · Prototyping & Craft</p>
+      <p>Abhishek pushes teams from sketch to working prototype, insisting that ideas live or die in the making. He keeps execution standards high without killing momentum.</p>
+    </article>
+    <article class="mentor-card">
+      <div class="mentor-avatar" data-letter="S">S</div>
+      <h3>Shijith VP</h3>
+      <p class="mentor-role">Mentor · Design Critique</p>
+      <p>Shijith runs critiques that force teams to defend every choice. The work that survives his reviews tends to be the work that survives the real world.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="footer"><p>© <span id="year"></span> Dudes</p></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+{
+  "projects": [
+    {
+      "id": "audio-recordings",
+      "title": "Audio Recordings",
+      "tag": "01 · Research",
+      "summary": "Raw interview audio from our field research sessions.",
+      "sections": [
+        { "type": "text", "heading": "Overview", "body": "Edit content.json to add audio embeds, session notes, and timestamps." },
+        { "type": "list", "heading": "Sessions", "items": ["Session 01 — placeholder", "Session 02 — placeholder"] }
+      ]
+    },
+    {
+      "id": "consolidated-personas",
+      "title": "Consolidated Personas",
+      "tag": "02 · Synthesis",
+      "summary": "Merged personas synthesized from across our user research.",
+      "sections": [
+        { "type": "text", "heading": "Method", "body": "Describe how individual personas were merged into consolidated archetypes." }
+      ]
+    },
+    {
+      "id": "personas-comparison-chart",
+      "title": "Personas Comparison Chart",
+      "tag": "03 · Synthesis",
+      "summary": "A side-by-side comparison of all personas across key dimensions.",
+      "sections": [
+        { "type": "text", "heading": "Dimensions", "body": "Replace this with the comparison framework you used." },
+        { "type": "image", "src": "assets/personas-chart.jpg", "alt": "Personas comparison chart" }
+      ]
+    },
+    {
+      "id": "hmw-question",
+      "title": "HMW Question",
+      "tag": "04 · Framing",
+      "summary": "Our refined How Might We question and how we arrived at it.",
+      "sections": [
+        { "type": "text", "heading": "Final HMW", "body": "Insert the final HMW statement here." },
+        { "type": "text", "heading": "Journey", "body": "Walk through the iterations that led to it." }
+      ]
+    },
+    {
+      "id": "journey-map",
+      "title": "Journey Map",
+      "tag": "05 · Synthesis",
+      "summary": "The end-to-end experience of our primary personas.",
+      "sections": [
+        { "type": "text", "heading": "Overview", "body": "Describe the journey stages." },
+        { "type": "image", "src": "assets/journey-map.jpg", "alt": "Journey map" }
+      ]
+    },
+    {
+      "id": "personas",
+      "title": "Personas",
+      "tag": "06 · Research",
+      "summary": "Individual personas captured from raw interview data.",
+      "sections": [
+        { "type": "text", "heading": "Personas", "body": "Add each persona's profile here." }
+      ]
+    },
+    {
+      "id": "rca",
+      "title": "RCA",
+      "tag": "07 · Analysis",
+      "summary": "Root cause analysis behind the problem we chose.",
+      "sections": [
+        { "type": "text", "heading": "Problem", "body": "State the problem." },
+        { "type": "list", "heading": "Root causes", "items": ["Cause 1", "Cause 2", "Cause 3"] }
+      ]
+    },
+    {
+      "id": "responses-and-graph-hmw",
+      "title": "Responses and Graph (HMW)",
+      "tag": "08 · Data",
+      "summary": "Quantitative responses to our HMW survey, visualized.",
+      "sections": [
+        { "type": "text", "heading": "Survey", "body": "Describe the survey method and sample." },
+        { "type": "image", "src": "assets/hmw-graph.jpg", "alt": "HMW responses graph" }
+      ]
+    },
+    {
+      "id": "solution",
+      "title": "Solution",
+      "tag": "09 · Outcome",
+      "summary": "Shield Content Warning — a Chrome extension that detects and flags misinformation in real time.",
+      "sections": [
+        { "type": "text", "heading": "What it is", "body": "Shield Content Warning is a Chrome extension that detects and flags misinformation in real time." },
+        { "type": "text", "heading": "How it works", "body": "Describe the technical approach and user experience." }
+      ]
+    },
+    {
+      "id": "transcripts",
+      "title": "Transcripts",
+      "tag": "10 · Research",
+      "summary": "Written transcripts of every interview.",
+      "sections": [
+        { "type": "text", "heading": "Index", "body": "List interview transcripts here." }
+      ]
+    }
+  ]
+}

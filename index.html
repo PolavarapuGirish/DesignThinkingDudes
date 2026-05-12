@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dudes — CSE Project Group</title>
+<meta name="description" content="Dudes — a computer science engineering project group showcasing collaborative work, research, and prototypes." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span class="brand-mark">◇</span> Dudes</a>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="mentors.html">Mentors</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Computer Science · Engineering Collective</p>
+        <h1>We build, break, and<br/><span class="grad">re-architect</span> things.</h1>
+        <p class="lead">Dudes is an eight-person project group experimenting at the intersection of systems, AI, and human-centered design. Below: the work we ship.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#projects">Browse projects →</a>
+          <a class="btn ghost" href="about.html">About the course</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb"></div>
+        <div class="grid-lines"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="members">
+    <h2 class="section-title">The team</h2>
+    <div class="member-grid">
+      <article class="member lead-card">
+        <div class="avatar">G</div>
+        <h3>Girish</h3>
+        <p class="role">Group Leader</p>
+        <p class="id">SE24UCSE177</p>
+      </article>
+      <article class="member"><div class="avatar">V</div><h3>Varshith</h3><p class="id">SE24UCSE194</p></article>
+      <article class="member"><div class="avatar">K</div><h3>Kaushik</h3><p class="id">SE24UCSE228</p></article>
+      <article class="member"><div class="avatar">S</div><h3>Shiva</h3><p class="id">SE23UCSE074</p></article>
+      <article class="member"><div class="avatar">L</div><h3>Lokesh</h3><p class="id">SE24UARI128</p></article>
+      <article class="member"><div class="avatar">N</div><h3>Navaneeth</h3><p class="id">SE24UARI143</p></article>
+      <article class="member"><div class="avatar">D</div><h3>Durgesh</h3><p class="id">SE24UARI120</p></article>
+      <article class="member"><div class="avatar">Y</div><h3>Yashvith</h3><p class="id">SE24UCSE203</p></article>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="section-head">
+      <h2 class="section-title">Project categories</h2>
+      <p class="section-sub">Each card opens an internal project page — content is loaded dynamically from <code>content.json</code>.</p>
+    </div>
+    <div id="categoryGrid" class="category-grid">
+      <!-- populated by app.js -->
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Dudes · Built for GitHub Pages</p>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  if (window.Dudes) window.Dudes.renderCategoryGrid('categoryGrid');
+</script>
+</body>
+</html>

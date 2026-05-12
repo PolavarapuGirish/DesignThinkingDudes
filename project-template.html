@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Project — Dudes</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span class="brand-mark">◇</span> Dudes</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="mentors.html">Mentors</a>
+  </nav>
+</header>
+
+<main class="project-page">
+  <a class="back-link" href="index.html">← All projects</a>
+  <div id="projectRoot">
+    <p class="loading">Loading project…</p>
+  </div>
+</main>
+
+<footer class="footer"><p>© <span id="year"></span> Dudes</p></footer>
+<script src="app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  if (window.Dudes) window.Dudes.renderProjectPage('projectRoot');
+</script>
+</body>
+</html>
